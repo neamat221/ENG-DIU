@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    padding:40px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    width:80%;
+    max-width:700px;
+}
+
+.title{
+    font-size:3rem;
+    color:white;
+    text-shadow:0 0 15px #ff00cc;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #fff,0 0 20px #ff00cc;
+    }
+    to{
+        text-shadow:0 0 20px #fff,0 0 40px #ff00cc;
+    }
+}
+
+.message{
+    color:white;
+    font-size:1.2rem;
+    margin:20px 0;
+    line-height:1.8;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#ff4081;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#e91e63;
+}
+
+#surprise{
+    margin-top:20px;
+    font-size:1.8rem;
+    color:#fff;
+    animation:pop .8s ease;
+}
+
+.hidden{
+    display:none;
+}
+
+@keyframes pop{
+    from{
+        transform:scale(0);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+.balloons span{
+    position:absolute;
+    width:60px;
+    height:80px;
+    border-radius:50%;
+    animation:float 8s linear infinite;
+}
+
+.balloons span:nth-child(1){
+    background:#ff4d6d;
+    left:10%;
+    animation-delay:0s;
+}
+
+.balloons span:nth-child(2){
+    background:#ffbe0b;
+    left:30%;
+    animation-delay:2s;
+}
+
+.balloons span:nth-child(3){
+    background:#3a86ff;
+    left:50%;
+    animation-delay:4s;
+}
+
+.balloons span:nth-child(4){
+    background:#8338ec;
+    left:70%;
+    animation-delay:1s;
+}
+
+.balloons span:nth-child(5){
+    background:#06d6a0;
+    left:90%;
+    animation-delay:3s;
+}
+
+@keyframes float{
+    0%{
+        bottom:-100px;
+        transform:translateX(0);
+    }
+    100%{
+        bottom:110%;
+        transform:translateX(50px);
+    }
+}
